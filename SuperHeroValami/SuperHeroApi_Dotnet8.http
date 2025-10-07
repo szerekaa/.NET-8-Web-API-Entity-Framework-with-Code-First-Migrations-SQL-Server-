@@ -1,0 +1,33 @@
+@SuperHeroApi_Dotnet8_HostAddress = https://localhost:7060
+
+GET {{SuperHeroApi_Dotnet8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{SuperHeroApi_Dotnet8_HostAddress}}/api/superhero
+
+###
+
+POST {{SuperHeroApi_Dotnet8_HostAddress}}/api/superhero
+Content-Type: application/json
+
+{
+  //SuperHero
+}
+
+###
+
+@id=0
+PUT {{SuperHeroApi_Dotnet8_HostAddress}}/api/superhero/{{id}}
+Content-Type: application/json
+
+{
+  //SuperHero
+}
+
+###
+
+DELETE {{SuperHeroApi_Dotnet8_HostAddress}}/api/superhero?id={{id}}
+
+###
